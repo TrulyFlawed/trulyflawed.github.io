@@ -3,6 +3,7 @@ title: "Enthralled by OpenStreetMap"
 description: "I've taken a rather sudden liking to the project, and hope to do good with my contributions."
 date: 2026-08-28
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wllj4vwg2q"
 ---
 In something that should not surprise anyone, I have spent the last two or so months mapping on OpenStreetMap (OSM) almost completely out of nowhere.
 

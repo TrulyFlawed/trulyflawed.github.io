@@ -3,6 +3,7 @@ title: "Proton transformed how I do email"
 description: "And when all is said and done, I don't think I will ever go back."
 date: 2026-11-03
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wllm2xj32t"
 ---
 Proton has been cooking up something quite special recently. 404 Media recently released a few reports (which I highly recommend you read yourself)[^1] detailing aggressive pushes for LLM use at Proton, even in the face of employee concerns about insufficient security testing and quality assurance before shipping; CEO Andy Yen reportedly called these concerns "loser thinking" and that they should be using AI to move faster.
 

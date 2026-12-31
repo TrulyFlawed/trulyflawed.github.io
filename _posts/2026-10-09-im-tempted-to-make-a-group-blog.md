@@ -3,6 +3,7 @@ title: "I'm tempted to make a group blog"
 description: "It would be fun to think about things in public with my friends."
 date: 2026-10-09
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wllkc2ho2n"
 ---
 Writing is fun, and I like sharing my thoughts to the world. Though it does sometimes get a bit lonely talking into the void. I've thought of making some kind of AT Protocol-powered commenting system, but that only solves some of the issue. Comments are just a small part of interacting with ideas.
 

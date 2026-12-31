@@ -3,6 +3,7 @@ title: Removing the barrier between internal and external knowledge
 description: "Intentionally distancing myself from my own works, and opening up to others' ideas."
 date: 2026-02-04
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wllh7adl2m"
 ---
 It's an idea I've pondered ever since beginning to place more external knowledge into my Obsidian vault, but I recently decided to do away with the lines that separated internal and external knowledge in my vault.
 ## Why would you do that?

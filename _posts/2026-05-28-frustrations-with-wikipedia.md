@@ -3,6 +3,7 @@ title: Frustrations with Wikipedia
 description: "Its policies, ultimately good-natured, make covering niche, technical subjects difficult."
 date: 2026-05-28
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wllhwuvz2c"
 ---
 There is a frustration I experience as an editor of Wikipedia sometimes. It's one I have little power to change, and after thinking about it for a bit, it seems like this will never change (for valid reasons). My frustration stems from sourcing and research, as I primarily edit more niche articles around software—mainly note-taking apps.
 

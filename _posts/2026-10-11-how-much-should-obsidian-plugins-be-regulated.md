@@ -3,6 +3,7 @@ title: "How much should Obsidian plugins be regulated?"
 description: "Clear rules and guidelines for community plugins should exist, but to what extent?"
 date: 2026-10-11
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wllkn7b32w"
 ---
 I don't know. There's likely neither even a conclusive answer everyone would agree on nor one that would suffice for all situations.
 

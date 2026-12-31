@@ -3,6 +3,7 @@ title: "Beyond disambiguation pages"
 description: "Learning from how Wikipedia handles overlapping subjects to improve my Obsidian vault."
 date: 2026-10-03
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wlljxqdx25"
 ---
 Wikipedia and other Wikimedia sister projects have greatly influenced how I organize my Obsidian vault. This time, I talk about the influence of its disambiguation pages on my vault, and how I adapted some of its ideas to my needs.
 

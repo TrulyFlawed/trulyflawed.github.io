@@ -3,6 +3,7 @@ title: "Life through a lens"
 description: "Let your view be continually refined or changed to see with clarity."
 date: 2026-07-02
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wllibovg2n"
 ---
 We see everything through a variety of lenses.
 

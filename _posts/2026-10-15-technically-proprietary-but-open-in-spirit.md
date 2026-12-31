@@ -3,6 +3,7 @@ title: "Technically proprietary, but open in spirit"
 description: "Obsidian feels so much more open than most proprietary software"
 date: 2026-10-15
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wlllff7a2a"
 ---
 Who's ready for some pro-Obsidian propaganda? Joking, kind of. I'll be upfront, I'm a paying subscriber and plugin developer[^1] for Obsidian, and if you are a die-hard open-source lover who refuses to use proprietary apps altogether, I won't stop you; Obsidian is not for you. Now let's talk about how Obsidian feels so open (to me) despite being proprietary software.
 

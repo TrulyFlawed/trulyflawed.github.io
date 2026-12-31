@@ -3,6 +3,7 @@ title: "You should make a personal website NOW"
 description: "Having your own place to do anything with on the web is awesome."
 date: 2026-10-02
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wlljltj72d"
 ---
 Or don't, I just really love seeing people make things.
 

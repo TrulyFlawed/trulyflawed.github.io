@@ -3,6 +3,7 @@ title: Ladybird passes Apple's 90% threshold on web-platform-tests
 description: "A major milestone, but with a long path ahead of it."
 date: 2026-02-13
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wllhlssg2c"
 ---
 On October 5, 2025, the creator of the [Ladybird web browser][ladybird], [Andreas Kling][kling], announced on Twitter (and later, in the Ladybird October 2025 newsletter) that Ladybird had begun to pass over 90% of [web-platform-tests][wpt] (WPT).[^ladybird-wpt-announcement][^ladybird-october-2025-newsletter]
 

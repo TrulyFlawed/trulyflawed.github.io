@@ -2,8 +2,8 @@
 title: "Perfectionism is a scourge on my agency"
 description: "My affinity for craftsmanship consistently prevents me from finishing my works, and it sucks."
 date: 2026-10-19
-# modified: 2026-10-18
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wlllq6xo2q"
 ---
 It is damn near impossible for me to even start working on something sometimes. I think a lot of it comes from me wanting to do it right, not half-assing it. It's funny too, for a long time I think I've been at least semi-aware of how my perfectionism stops me from doing things and knowing that imperfect work is sometimes okay too.
 

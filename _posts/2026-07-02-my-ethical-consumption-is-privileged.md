@@ -3,6 +3,7 @@ title: "My ethical consumption is privileged"
 description: "It isn't viable for many, nor a perfect solution."
 date: 2026-07-02
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wlliqglg23"
 ---
 *Disclaimer: I would not be surprised if ethical consumption is not the right term for what I'm saying. I also want to clarify that a lot of this is just based on vibes and not really any strong understanding of this subject.*
 

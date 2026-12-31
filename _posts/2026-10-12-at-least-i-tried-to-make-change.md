@@ -4,6 +4,7 @@ description: "Voting alone is insufficient, but scoffing at it when you don't ev
 date: 2026-10-12
 modified: 2026-10-12
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wllkypyg2q"
 ---
 I was talking with a friend recently about how I would be voting in this year's Midterm elections. I know, voting isn't exactly a fun topic but we both share a lot of ideas politically.
 
