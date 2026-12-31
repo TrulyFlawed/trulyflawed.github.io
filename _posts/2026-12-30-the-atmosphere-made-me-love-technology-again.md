@@ -3,6 +3,7 @@ title: "The Atmosphere has made me love technology again"
 description: "I just can't get enough of it now that I've witnessed the vision. Long live the AT Protocol."
 date: 2026-12-30
 author: Duskfall
+at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wyuutdxl2w"
 ---
 Today I've been playing around with the Atmosphere a lot. I've joined new communities on [Colibri](https://colibri.social), posted a lot on [redthat](https://readth.at), tested [Reams](https://reams.ink), and given feedback to Reams using [userinput](https://userinput.app), added a blog post of mine to my [Semble](https://semble.so) collection, added [standard.site](https://standard.site) integration to my website, and, as usual, posted to [Bluesky](https://bsky.app).
 
