@@ -29,6 +29,9 @@ plugins:
   - jekyll-sitemap
   - jekyll-feed
 
+standard_site:
+  publication: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.publication/3n5wjvreept2t"
+
 kramdown:
   footnote_link_text: "[%s]" # Make inline footnotes closer to Wikipedia's style
   footnote_backlink: "↩︎" # switch to this symbol so it doesn't appear as an emoji on mobile
