@@ -49,6 +49,8 @@ GEM
       sass-embedded (~> 1.75)
     jekyll-sitemap (1.4.0)
       jekyll (>= 3.7, < 5.0)
+    jekyll-standard-site (0.2.0)
+      jekyll (>= 3.7, < 5.0)
     jekyll-watch (2.2.1)
       listen (~> 3.0)
     json (2.12.2)
@@ -88,6 +90,7 @@ DEPENDENCIES
   jekyll (~> 4.4)
   jekyll-feed (~> 0.12)
   jekyll-sitemap
+  jekyll-standard-site (~> 0.2.0)
 
 BUNDLED WITH
   4.0.5
