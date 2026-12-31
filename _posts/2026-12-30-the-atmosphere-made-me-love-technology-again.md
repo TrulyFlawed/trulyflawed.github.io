@@ -5,7 +5,7 @@ date: 2026-12-30
 author: Duskfall
 at_uri: "at://did:plc:e6xj2elallqfjdja6x55ntbb/site.standard.document/3n5wyuutdxl2w"
 ---
-Today I've been playing around with the Atmosphere a lot. I've joined new communities on [Colibri](https://colibri.social), posted a lot on [redthat](https://readth.at), tested [Reams](https://reams.ink), and given feedback to Reams using [userinput](https://userinput.app), added a blog post of mine to my [Semble](https://semble.so) collection, added [standard.site](https://standard.site) integration to my website, and, as usual, posted to [Bluesky](https://bsky.app).
+Today I've been playing around with the Atmosphere a lot. I've joined new communities on [Colibri](https://colibri.social), posted a lot on [redthat](https://redth.at), tested [Reams](https://reams.ink), and given feedback to Reams using [userinput](https://userinput.app), added a blog post of mine to my [Semble](https://semble.so) collection, added [standard.site](https://standard.site) integration to my website, and, as usual, posted to [Bluesky](https://bsky.app).
 
 That's a lot. And if you had told me a year ago that I would be interacting with the Atmosphere as often as I did today, I'd be astonished. [Baffled](https://redth.at/c/did:plc:2h43xtnicrvaha4izm7xmr62/did:plc:e6xj2elallqfjdja6x55ntbb/3n5uikmwf2625), even. Many of you reading likely haven't heard of any of these apps (except for maybe Bluesky), but they've all been on my mind for months at this point.
 
